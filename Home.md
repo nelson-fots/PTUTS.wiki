@@ -1,5 +1,5 @@
 ------------------------------------------------
-WIKI du package  R fonctions2A - BUT Sciences des données
+Wiki et communication autour du package  R fonctions2A - BUT Sciences des données
 ------------------------------------------------
 
 ## Présentation générale
