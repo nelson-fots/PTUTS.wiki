@@ -2,12 +2,12 @@
 WIKI du package  R sdtools - BUT Sciences des données
 ------------------------------------------------
 
-##Présentation générale
+## Présentation générale
 
 Ce package R a été développé par des étudiants du BUT Sciences des données.
 Son objectif est d'accompagner les étudiants dans l'apprentissage des statistiques et des séries chronologies à travers des fonctions simples, commentées et illustrées par des exemples concrets.
 
-##Public visé
+## Public visé
 
 Le package s'adresse : 
 - aux étudiants de BUT SD, 
