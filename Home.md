@@ -1,5 +1,5 @@
 ------------------------------------------------
-WIKI du package  R sdtools - BUT Sciences des données
+WIKI du package  R fonctions2A - BUT Sciences des données
 ------------------------------------------------
 
 ## Présentation générale
