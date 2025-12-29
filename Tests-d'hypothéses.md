@@ -14,9 +14,13 @@ Cette partie du package regroupe les principaux test statistiques vus dans le ca
 
 ## Exemple
 ```{r}
+#1.Générer 30 valeur à l'aide de rnorm , mu0 = 10
 x <- rnorm(30, mean = 10)
+#2.Utilisation de la fonction test_moyenne du package(pour savoir si mu = mu0(10), H0)
 res <- test_moyenne(x, mu0 = 10)
+#3.Extraction de la p-value
 res$p.value
+#4.Savoir quelle décision prendre, rejet ou non de H0
 interpretation_test(res$p.value)
 ```
 
