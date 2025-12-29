@@ -15,7 +15,7 @@ Cette partie du package regroupe les principaux test statistiques vus dans le ca
 ## Exemple
 ```{r}
 x <- rnorm(30, mean = 10)
-res <- test_moyenne(x, mu_zero = 10)
+res <- test_moyenne(x, mu0 = 10)
 res$p.value
 interpretation_test(res$p.value)
 ```
