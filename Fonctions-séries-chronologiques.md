@@ -3,7 +3,7 @@
 Une série chronologique représente l'évolution d'un phénomène dans le temps.
 Cette partie propose des outils pour analyser ce type de données.
 ## Fonctionnalités disponibles
-- moyenne_mobile():
+### - moyenne_mobile():
 Calcule une moyenne mobile afin de lisser une série temporelle et réduire les fluctuations de court terme.
 Elle permet de mieux visualiser la tendance globale de la série.
 
