@@ -11,11 +11,11 @@ Elle permet de mieux visualiser la tendance globale de la série.
 Applique un lissage exponentiel simple en donnant plus de poids aux observations récentes.
 Cette méthode est adaptée aux séries sans tendance ni saisonnalité marquées.
 
--lissage_exp_double():
+- lissage_exp_double():
 Met en œuvre le lissage exponentiel double, qui prend en compte le niveau et la tendance.
 Elle est utilisée lorsque la série présente une évolution croissante ou décroissante.
 
--tendance_lineaire():
+- tendance_lineaire():
 Estime une tendance linéaire par régression afin de résumer l’évolution globale de la série dans le temps.
 
 - tendance_non_lineaire():
@@ -27,8 +27,7 @@ Le modèle additif est utilisé lorsque l’amplitude de la saisonnalité est co
 
 - modele_auto_regressif():
 Ajuste un modèle auto-régressif afin de modéliser la dépendance de la série à ses valeurs passées.
-
-- Résumé d'une série temporelle 
+ 
 - seuillage_quantile():
 Permet de détecter ou de limiter l’influence des valeurs extrêmes à l’aide de seuils basés sur des quantiles(détection d'anomalies).
 
