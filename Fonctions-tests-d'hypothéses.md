@@ -19,10 +19,10 @@ Teste si un échantillon suit une loi normale.
 ### - test_khi_deux():
 Réalise un test du Khi-deux pour étudier une indépendance ou une adéquation à une loi théorique.
 
-### - test_probabilite()
+### - test_probabilite():
 Effectue un test binomial exact sur une probabilité.
 
-### - interpretation_automatique()
+### - interpretation_automatique():
 Propose une interprétation automatique des résultats d’un test statistique à partir de la p-value.
 Elle indique clairement si l’hypothèse nulle est rejetée ou non, dans un langage accessible aux étudiants.
 
