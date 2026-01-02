@@ -26,6 +26,20 @@ Effectue un test binomial exact sur une probabilité.
 Propose une interprétation automatique des résultats d’un test statistique à partir de la p-value.
 Elle indique clairement si l’hypothèse nulle est rejetée ou non, dans un langage accessible aux étudiants.
 
+### - ic_mean():
+- Principe
+La fonction ic_mean() calcule un intervalle de confiance pour la moyenne d’un échantillon en utilisant la loi de Student. Elle permet d’estimer une plage de valeurs dans laquelle la moyenne réelle de la population a de fortes chances de se situer, compte tenu des données observées.
+
+- Interprétation
+Plus la taille de l’échantillon est grande, plus l’intervalle de confiance est étroit. Si une valeur de référence appartient à cet intervalle, elle est compatible avec les données observées. Cette fonction complète naturellement les tests de moyenne en apportant une information sur l’incertitude de l’estimation.
+
+### - ic_variance(): 
+- Principe
+La fonction ic_variance() calcule un intervalle de confiance pour la variance d’un échantillon à partir de la loi du Khi-deux. Elle repose sur l’hypothèse que les données suivent une loi normale, condition classique dans l’estimation de la variance.
+
+- Interprétation
+L’intervalle obtenu donne une estimation de la dispersion réelle des données. Un intervalle large indique une forte incertitude, souvent liée à un faible nombre d’observations. Cette fonction est particulièrement utile pour compléter les tests portant sur la variance.
+
 Les fonctions proposées ont été sélectionnées afin de couvrir les notions essentielles du programme de BUT Science des Données, tout en restant simples, cohérentes et pédagogiques.
 
 ## Exemple
