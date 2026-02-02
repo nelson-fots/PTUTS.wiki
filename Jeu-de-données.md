@@ -28,7 +28,9 @@ plot(ts_visiteurs)
 ```
 
 ## Application des fonctions
-- Visualisation de la série : <img width="523" height="332" alt="Image" src="https://github.com/user-attachments/assets/87b0188c-ef70-4823-b594-bbf2d4e8fa02" />
+- Visualisation de la série : 
+
+<img width="523" height="332" alt="Image" src="https://github.com/user-attachments/assets/87b0188c-ef70-4823-b594-bbf2d4e8fa02" />
 
 ## Intérêt pédagogique
 
