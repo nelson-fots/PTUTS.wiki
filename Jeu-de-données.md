@@ -32,6 +32,21 @@ plot(ts_visiteurs)
 
 <img width="523" height="332" alt="Image" src="https://github.com/user-attachments/assets/87b0188c-ef70-4823-b594-bbf2d4e8fa02" />
 
+- 
+<img width="557" height="322" alt="Image" src="https://github.com/user-attachments/assets/5429369d-eed4-4939-bd2c-984309b13e66" />
+
+-
+<img width="529" height="327" alt="Image" src="https://github.com/user-attachments/assets/11af7be3-18f2-440f-8548-bb1b0391629a" />
+
+-
+<img width="557" height="331" alt="Image" src="https://github.com/user-attachments/assets/2a64d54d-ea97-4cb1-a492-d32ead720d90" />
+
+
+-
+<img width="556" height="337" alt="Image" src="https://github.com/user-attachments/assets/120b24dc-ea6a-47c0-a669-7296ce1a50c5" />
+
+
+
 ## Intérêt pédagogique
 
 L’utilisation d’un jeu de données unique permet aux étudiants de se concentrer sur les méthodes statistiques plutôt que sur la compréhension de plusieurs contextes différents.
