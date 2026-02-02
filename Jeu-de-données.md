@@ -26,6 +26,10 @@ Aprés avoir charger le package avec library(fonctions2A), vous pouvez charger n
 data(ts_visiteurs)
 plot(ts_visiteurs)
 ```
+
+## Application des fonctions
+- Visualisation de la série : <img width="523" height="332" alt="Image" src="https://github.com/user-attachments/assets/87b0188c-ef70-4823-b594-bbf2d4e8fa02" />
+
 ## Intérêt pédagogique
 
 L’utilisation d’un jeu de données unique permet aux étudiants de se concentrer sur les méthodes statistiques plutôt que sur la compréhension de plusieurs contextes différents.
