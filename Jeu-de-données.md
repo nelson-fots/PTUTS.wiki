@@ -29,10 +29,6 @@ plot(ts_visiteurs)
 
 ## Application des fonctions
 - Visualisation de la série : 
-
-<img width="523" height="332" alt="Image" src="https://github.com/user-attachments/assets/87b0188c-ef70-4823-b594-bbf2d4e8fa02" />
-
-- 
 <img width="557" height="322" alt="Image" src="https://github.com/user-attachments/assets/5429369d-eed4-4939-bd2c-984309b13e66" />
 
 -
@@ -45,6 +41,8 @@ plot(ts_visiteurs)
 -
 <img width="556" height="337" alt="Image" src="https://github.com/user-attachments/assets/120b24dc-ea6a-47c0-a669-7296ce1a50c5" />
 
+-
+<img width="523" height="332" alt="Image" src="https://github.com/user-attachments/assets/87b0188c-ef70-4823-b594-bbf2d4e8fa02" />
 
 
 ## Intérêt pédagogique
